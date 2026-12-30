@@ -10,12 +10,12 @@ Este repositório reúne o plano completo da trilha, o progresso etapa a etapa e
 
 | Bloco | Etapas | Status |
 |---|---|---|
-| 1. Node.js e arquitetura orientada a eventos | — | ✅ Concluído |
+| 1. Node.js e arquitetura orientada a eventos | — | 🔄 Em andamento |
 | 2. npm, módulos e versionamento | — | ✅ Concluído |
 | 3. HTTP, DNS e TCP/IP | — | ✅ Concluído |
 | 4. Express: roteamento e middlewares | — | ✅ Concluído |
 | 5. APIs REST e microserviços | — | ✅ Concluído |
-| 6. Tratamento de erros e observabilidade | — | ✅ Concluído |
+| 6. Tratamento de erros e observabilidade | — | ⬜ A fazer |
 | 7. WebSockets e Pub/Sub | — | ✅ Concluído |
 | 8. Segurança e privacidade | — | ✅ Concluído |
 | 9. Autenticação e autorização | — | ✅ Concluído |
